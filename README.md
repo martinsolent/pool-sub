@@ -1,6 +1,6 @@
 # Pool Sub
 
-A single-page browser game (`index.html`, no build or dependencies) where you drive a home-built, radio-controlled submarine with a clear hull, so you can watch its insides at work: a ballast tank that fills and empties, and a weight sliding on a threaded rod.
+Drive a home-built, radio-controlled submarine with a clear hull, so you can watch its insides at work: a ballast tank that fills and empties, and a weight sliding on a threaded rod.
 
 ## Running
 
