@@ -1,5 +1,10 @@
 # Pool Sub
 
+[![Pool Sub screenshot](docs/screenshot.png)](https://martinsolent.github.io/pool-sub/index.html)
+
+- **Play now:** [martinsolent.github.io/pool-sub/index.html](https://martinsolent.github.io/pool-sub/index.html)
+- **Repository:** [github.com/martinsolent/pool-sub](https://github.com/martinsolent/pool-sub)
+
 Drive a home-built, radio-controlled submarine with a clear hull, so you can watch its insides at work: a ballast tank that fills and empties, and a weight sliding on a threaded rod.
 
 ## Running
